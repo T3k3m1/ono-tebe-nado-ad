@@ -1,17 +1,8 @@
 /* Общие блоки */
-a,
-.card__title {
-  text-decoration-skip-ink: none;
-}
-
 a {
+  text-decoration-skip-ink: none;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.23em;
-}
-
-.card__title {
-  text-decoration-thickness: auto;
-  text-underline-offset: auto;
 }
 
 .overlay {
@@ -110,13 +101,9 @@ a {
   background: url(../images/cover.jpg) center / cover no-repeat;
 }
 
-.cover__title,
-.cover__description {
+.cover__title {
   position: relative;
   z-index: 1;
-}
-
-.cover__title {
   margin: 0;
   font-size: 100px;
   line-height: 1.35;
@@ -149,6 +136,8 @@ a {
 }
 
 .cover__description {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -226,21 +215,22 @@ a {
   background-image: url(../images/card-lot-03.jpg);
 }
 
-.card__title,
-.card__text {
+.card__title {
   position: relative;
   z-index: 1;
-}
-
-.card__title {
   margin: 0;
   font-size: 22px;
   line-height: 1.2;
   text-transform: uppercase;
   text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
 }
 
 .card__text {
+  position: relative;
+  z-index: 1;
   margin: auto 0 0;
   padding-top: 20px;
   font-size: 20px;
